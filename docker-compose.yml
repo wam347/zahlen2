@@ -1,0 +1,19 @@
+services:
+  zahlen2:
+    build: .
+    image: zahlen2:latest
+    pull_policy: build     # Portainer baut das Image bei jedem Redeploy aus dem Git-Stand neu
+    container_name: zahlen2
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8473}:8080"   # Port auf dem Server; in Portainer über HOST_PORT änderbar
+    environment:
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-lehrer}
+      - TZ=Europe/Berlin
+      - LLDAP_URL=aus        # eigene Benutzerkonten, keine zentrale Anmeldung
+      - REGISTRIERUNG=an
+    volumes:
+      - zahlen2-data:/data
+
+volumes:
+  zahlen2-data:

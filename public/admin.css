@@ -1,0 +1,12 @@
+body.admin #app { max-width: 1200px; padding-bottom: 30px; }
+.tabs { display: flex; gap: 0; flex-wrap: wrap; margin: 10px 0; } .tabs .btn { margin: 0; } .tabs .btn.off { background: var(--panel2); color: var(--mute); }
+.grid { width: 100%; border-collapse: collapse; font-size: 14px; }
+.grid th, .grid td { border: 3px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: top; }
+.grid th { background: #101225; color: var(--yellow); position: sticky; top: 0; }
+.grid td.c { text-align: center; }
+.cell-done { background: #24433a; } .cell-run { background: #4a3f1d; } .cell-none { color: var(--mute); }
+.bar { height: 10px; background: #101225; border: 2px solid var(--line); min-width: 80px; } .bar > i { display: block; height: 100%; }
+.pill { display: inline-block; padding: 0 6px; border: 2px solid var(--line); background: var(--panel2); font-size: 12px; margin: 1px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+.code { font-size: 26px; font-weight: 900; color: var(--yellow); letter-spacing: 3px; }
+.sol { color: #ff0000; font-weight: 900; }

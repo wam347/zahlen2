@@ -1,0 +1,8 @@
+{
+  "name": "zahlen-escape",
+  "version": "1.0.0",
+  "description": "Escape-Game Marios Pizzeria – Zahlensysteme dezimal, binär, hexadezimal",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "license": "UNLICENSED"
+}
